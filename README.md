@@ -35,6 +35,8 @@ Seizure_Prediction_Project/
 | [Epileptic Seizure Recognition](https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition) | 11,500 | 178 | 2,300 | 9,200 | 1:4 |
 | [EEG Scaled Data](https://www.kaggle.com/datasets/subirbiswas19/eeg-dataset) | 2,129 | 36,864 | 342 | 1,787 | 1:5 |
 
+> **Note:** The `bonn_eeg_compiled.csv` and `Epileptic Seizure Recognition.csv` datasets are included directly in the repository in the `data/` folder. However, because the `EEG_Scaled_data.csv` dataset is approximately 2.6 GB (which exceeds GitHub's 100 MB file limit), it is not tracked here. Please download it directly using the link in the table above and place it in the `data/` directory to run the full pipeline.
+
 ---
 
 ## Preprocessing Pipelines

@@ -1,9 +1,8 @@
 # Mac OS
 .DS_Store
 
-# Data files
-data/
-*.csv
+# Large Data files (GitHub limit is 100MB)
+data/EEG_Scaled_data.csv
 
 # Jupyter Notebooks
 .ipynb_checkpoints/

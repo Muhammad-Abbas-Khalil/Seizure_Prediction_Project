@@ -1,0 +1,11 @@
+# Mac OS
+.DS_Store
+
+# Data files
+data/
+*.csv
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

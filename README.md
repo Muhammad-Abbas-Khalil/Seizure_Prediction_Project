@@ -1,6 +1,7 @@
 # Seizure Prediction Project
 **Major Assignment — Machine Learning**
 **Student:** Muhammad Abbas Khalil
+**BSCS-VI-A**
 **Due:** May 15, 2026
 
 ---

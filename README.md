@@ -30,9 +30,9 @@ Seizure_Prediction_Project/
 
 | Dataset | Rows | Features | Seizure | Non-Seizure | Imbalance Ratio |
 |---------|------|----------|---------|-------------|-----------------|
-| Bonn EEG | 500 | 4,097 | 100 | 400 | 1:4 |
-| Epileptic Seizure Recognition | 11,500 | 178 | 2,300 | 9,200 | 1:4 |
-| EEG Scaled Data | 2,129 | 36,864 | 342 | 1,787 | 1:5 |
+| [Bonn EEG](https://www.kaggle.com/datasets/ashwanikumari/bonn-university-eeg) | 500 | 4,097 | 100 | 400 | 1:4 |
+| [Epileptic Seizure Recognition](https://www.kaggle.com/datasets/harunshimanto/epileptic-seizure-recognition) | 11,500 | 178 | 2,300 | 9,200 | 1:4 |
+| [EEG Scaled Data](https://www.kaggle.com/datasets/subirbiswas19/eeg-dataset) | 2,129 | 36,864 | 342 | 1,787 | 1:5 |
 
 ---
 
